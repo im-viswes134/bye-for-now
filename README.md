@@ -1,27 +1,25 @@
 # Bye For Now
 
-# Summary
+A small WhatsApp sticker project based on artwork shown at the end of a British Council LearnEnglish Teens lesson.
 
-A WhatsApp sticker that I made from art from a web-page from British Concil (link: https://learnenglishteens.britishcouncil.org/grammar/b1-b2-grammar/can-could-would-invitations-offers-requests-permission ; watch the end of the video)
+## The story
 
-# The STORY
+During the December 2026 school holidays, I was preparing to begin Secondary One. I wanted to revise my English, so a friend recommended the British Council's LearnEnglish Teens grammar lessons.
 
-It's the December holidays of 2026. As I am going to go to Secondary One, (Grade 7, internationally) I wanted to prepare for the upcoming school year.
-As such, I wanted to study some English. My friend, who was also studying with me, recommended that I visit this lovely web-site by British Council
-(link: https://learnenglishteens.britishcouncil.org/grammar/b1-b2-grammar) to study English. As such, I agreed.
+I visited the lesson on [can, could and would for invitations, offers, requests and permission](https://learnenglishteens.britishcouncil.org/grammar/b1-b2-grammar/can-could-would-invitations-offers-requests-permission) and watched its video. I enjoyed the lesson, and the artwork shown at the end caught my attention (see [source.png](source.png)).
 
-Upon visiting the link, I clicked on the first lesson, titled: Can, could and would for invitations, offers, requests and permission. After that, I 
-watched the video. It was quite fun! However, the cherry on top was the last part. (see source.jpg) Upon seeing it, I knew what to do. I
-immediately cropped the sticker and posted it to some of my friends on WhatsApp.
+I cropped the image into a WhatsApp sticker and shared it with some friends. This repository documents that little creative project and where the original artwork came from.
 
-~~That is all.~~
+## Copyright and permissions
 
-# Contact me!
+The original artwork is from a British Council LearnEnglish Teens page and remains the property of its respective copyright owner. I created the crop/sticker, but I do not claim ownership of the underlying artwork.
 
-To contact me, you may write to my e-mail: **hello@viswes.com**. Else, you may fill in this form: **https://go.viswes.com/contact-me**.
+Permission to redistribute or reuse the original artwork has not been confirmed. Please do not interpret this repository as granting a licence to the British Council artwork. Any reuse of that artwork may require permission from the copyright owner.
 
-# Other
+## Contact
 
-Visit **viswes.com**! Thank you!
+You can contact me at **hello@viswes.com** or use [my contact form](https://go.viswes.com/contact-me).
 
+## Other
 
+Visit [viswes.com](https://viswes.com). Thank you!
